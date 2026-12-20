@@ -44,6 +44,7 @@
       <a href="#about">About</a>
       <a href="#impact">Impact</a>
       <a href="#projects">Projects</a>
+      <a href="#work-samples">Work samples</a>
       <a href="#competencies">Skills</a>
       <a href="#timeline">Timeline</a>
       <a href="#contact" class="nav-cta">Contact Me</a>
@@ -165,6 +166,61 @@
     </section>
 
     <!-- Core Competencies Section (Organized by Resume Domains) -->
+    <!-- Public-safe work samples -->
+    <section class="section-pad" id="work-samples" aria-labelledby="work-samples-title">
+      <div class="content-wrap">
+        <div class="section-heading">
+          <p class="eyebrow">PROOF OF WORK</p>
+          <h2 id="work-samples-title">Work samples</h2>
+          <p>Three examples of how I make an operational decision, route an exception, or turn a requirement into a test. These are public-safe examples, not client records or internal documents.</p>
+        </div>
+        <div class="artifact-grid">
+          <article class="artifact-card" id="renewal-capacity-sample">
+            <p class="case-label">Capacity planning · Take-home simulation</p>
+            <h3>Renewal Rush 45K</h3>
+            <p>Compared staffing and queue priorities for a fictional insurance renewal covering 45,000 people. The model showed how each choice changed backlog, staffing cost and coverage cards delivered by the deadline.</p>
+            <ul class="chip-list" aria-label="Methods and tools"><li>Google Sheets</li><li>Scenario modelling</li></ul>
+            <details class="case-detail">
+              <summary>Read the planning sample</summary>
+              <dl>
+                <div><dt>Decision</dt><dd>Which queue policy and staffing plan gives the best chance of meeting the deadline without adding unnecessary shifts?</dd></div>
+                <div><dt>Comparison</dt><dd>Hold demand constant, compare two queue policies, then vary staffing to see when the backlog clears.</dd></div>
+                <div><dt>What I checked</dt><dd>Compare cost and cards delivered on time. Check that opening backlog plus new cases minus completed cases equals ending backlog.</dd></div>
+              </dl>
+            </details>
+          </article>
+          <article class="artifact-card" id="delivery-exceptions-sample">
+            <p class="case-label">Delivery operations · Synthetic demo</p>
+            <h3>Delivery exception triage</h3>
+            <p>Built a 20-shipment demo that flags which delivery exceptions still have time for action and who should handle them. It flagged 17 exceptions representing ₹39,142 in synthetic order value at risk, not recovered revenue.</p>
+            <ul class="chip-list" aria-label="Methods and tools"><li>Decision rules</li><li>Ops handoffs</li></ul>
+            <details class="case-detail">
+              <summary>Read the routing sample</summary>
+              <dl>
+                <div><dt>Failed delivery, cutoff still open</dt><dd>Send to Support for review and show the time left to request a reattempt.</dd></div>
+                <div><dt>Overdue parcel, recent carrier scan</dt><dd>Route to Logistics to review the live status and decide the next step.</dd></div>
+                <div><dt>Stale carrier data</dt><dd>Flag for verification before any customer contact. The demo does not send messages or issue refunds.</dd></div>
+              </dl>
+            </details>
+          </article>
+          <article class="artifact-card" id="inspection-uat-sample">
+            <p class="case-label">Business analysis · Illustrative UAT</p>
+            <h3>Quality inspection acceptance checks</h3>
+            <p>A simplified test sample inspired by the live inspection rollout. It shows how a grading rule becomes an expected system result that a tester can verify.</p>
+            <ul class="chip-list" aria-label="Methods and tools"><li>Acceptance criteria</li><li>UAT</li></ul>
+            <details class="case-detail">
+              <summary>Read the test cases</summary>
+              <dl>
+                <div><dt>Complete checklist, passing grade</dt><dd>Save the inspection without raising a replacement request.</dd></div>
+                <div><dt>Complete checklist, qualifying failed part</dt><dd>Save the inspection and confirm that the request points to the correct part and device.</dd></div>
+                <div><dt>Required check missing</dt><dd>Block final submission and identify the missing check without creating a replacement request.</dd></div>
+              </dl>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section-pad" id="competencies" aria-labelledby="competencies-title">
       <div class="content-wrap">
         <div class="section-heading reveal">
