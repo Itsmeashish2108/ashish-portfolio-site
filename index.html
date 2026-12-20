@@ -103,7 +103,7 @@
     <!-- Transformation Projects Section (All 6 from Resume) -->
     <section class="section-pad" id="projects" aria-labelledby="projects-title">
       <div class="content-wrap">
-        <div class="section-heading"><p class="eyebrow">02 / SELECTED WORK</p><h2 id="projects-title">Transformation projects</h2><p>High-level summaries of real work. The validation examples are illustrative and do not include internal specifications or customer records.</p></div>
+        <div class="section-heading"><p class="eyebrow">02 / SELECTED WORK</p><h2 id="projects-title">Transformation projects</h2><p>Start with what changed, then open a case to see the problem, what I owned, and how I checked the change. Test examples are illustrative and use no customer records.</p></div>
         <div class="filters" role="group" aria-label="Filter projects" hidden>
           <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All projects</button>
           <button class="filter-btn" type="button" data-filter="erp" aria-pressed="false">ERP</button>
@@ -117,51 +117,107 @@
           <article id="quality-inspection" class="case-card" data-category="operations erp" data-case-key="quality-inspection">
             <p class="case-label">Operations · Quality</p>
             <h3>Quality inspection automation</h3>
-            <p class="case-outcome-lead">Replaced spreadsheet checklists with a standard ERP inspection and rework flow.</p>
+            <p class="case-outcome-lead">Cut inspection time from 24 to 11 minutes per laptop. Missed material requests fell from 26% to 8–10%.</p>
             <ul class="chip-list" aria-label="Methods and tools"><li>ERPNext</li><li>Process mapping</li><li>UAT</li></ul>
-            <details class="case-detail"><summary>Read project notes</summary><dl><div><dt>My contribution</dt><dd>Defined structured checks and grading rules, linked diagnostics to the inspection record, and helped validate when a replacement request should be raised.</dd></div><div><dt>Illustrative validation check</dt><dd>Test that a qualifying grade raises the correct request and an incomplete checklist cannot be treated as final.</dd></div></dl></details>
+            <details class="case-detail">
+              <summary>Read the case study</summary>
+              <dl>
+                <div><dt>The problem</dt><dd>Inspectors could flag a failed part without a replacement request reaching the materials team. Manual entry also slowed inspections.</dd></div>
+                <div><dt>What I owned</dt><dd>Refined the proposed workflow with inspectors, defined consistent grading and material-request rules, and linked automatic laptop-spec capture to the ERP inspection record.</dd></div>
+                <div><dt>How I checked it</dt><dd>Tested that a qualifying failed part produced the correct request and that a passing inspection did not. Checked incomplete inspection paths before rollout.</dd></div>
+                <div><dt>What changed</dt><dd>The rollout cut inspection time by 54% and avoided 16–18 missed requests per 100 required. The annual INR figure above values estimated staff time, not material or payroll savings.</dd></div>
+              </dl>
+            </details>
           </article>
           <article id="shopify-integration" class="case-card" data-category="e-commerce erp" data-case-key="shopify-integration">
             <p class="case-label">Commerce · Integrations</p>
             <h3>Shopify and ERP inventory sync</h3>
-            <p class="case-outcome-lead">Mapped stock and variants across Shopify and ERPNext, reducing manual order entry and making sync exceptions easier to trace.</p>
+            <p class="case-outcome-lead">Reduced manual order entry and made Shopify–ERPNext sync failures traceable.</p>
             <ul class="chip-list" aria-label="Methods and tools"><li>Shopify API</li><li>ERPNext</li><li>Data mapping</li></ul>
-            <details class="case-detail"><summary>Read project notes</summary><dl><div><dt>My contribution</dt><dd>Mapped Shopify variants to ERP items and available stock. Exposed unmapped items and failed syncs so teams could see which record needed attention and investigate the cause.</dd></div><div><dt>Illustrative validation check</dt><dd>Use sample SKUs to check a successful update, a missing mapping and a failed batch.</dd></div></dl></details>
+            <details class="case-detail">
+              <summary>Read the case study</summary>
+              <dl>
+                <div><dt>The problem</dt><dd>Product variants and inventory needed to stay aligned across storefront and ERP even when preorders were allowed.</dd></div>
+                <div><dt>What I owned</dt><dd>Defined mappings for variants, orders and available inventory, with separate rules for preorders. Worked through API responses and made missing mappings and failed updates visible.</dd></div>
+                <div><dt>How I checked it</dt><dd>Used SQL and Postman to reconcile sample records and test successful updates, missing mappings and failed batches.</dd></div>
+                <div><dt>What changed</dt><dd>Operations could trace a failure to the affected record rather than manually comparing both systems.</dd></div>
+              </dl>
+            </details>
           </article>
           <article id="refund-automation" class="case-card" data-category="finance e-commerce erp" data-case-key="refund-automation">
             <p class="case-label">Finance · Returns</p>
             <h3>Refund and credit-note workflow</h3>
             <p class="case-outcome-lead">Cut refund turnaround by 40% with validation checks and automated credit notes.</p>
             <ul class="chip-list" aria-label="Methods and tools"><li>ERPNext</li><li>Business rules</li><li>Finance controls</li></ul>
-            <details class="case-detail"><summary>Read project notes</summary><dl><div><dt>My contribution</dt><dd>Defined refund checks against the order, dispatch and invoice, with different paths for customer returns, partial returns and RTO. Helped connect approved outcomes to credit-note automation.</dd></div><div><dt>Illustrative validation check</dt><dd>Use sample orders to verify a valid return, mismatched records and an already-refunded item. No production rules or transaction data are shared.</dd></div></dl></details>
+            <details class="case-detail">
+              <summary>Read the case study</summary>
+              <dl>
+                <div><dt>The problem</dt><dd>Cancellations, partial returns and items returned by the carrier needed different checks before finance could process a refund.</dd></div>
+                <div><dt>What I owned</dt><dd>Mapped the decision paths and defined which order, invoice and delivery records had to agree. Connected eligible outcomes to credit-note automation.</dd></div>
+                <div><dt>How I checked it</dt><dd>Covered a valid return, a mismatched record and a case where the item had already been refunded using illustrative transactions.</dd></div>
+                <div><dt>What changed</dt><dd>Refunds moved through a more consistent workflow, with 40% shorter turnaround. That figure measures elapsed turnaround, not hands-on labour.</dd></div>
+              </dl>
+            </details>
           </article>
           <article id="gst-einvoicing" class="case-card" data-category="finance erp" data-case-key="gst-einvoicing">
             <p class="case-label">Finance · Compliance</p>
             <h3>GST e-invoicing and e-way bills</h3>
-            <p class="case-outcome-lead">Made invoice and dispatch exceptions easier for finance and operations teams to resolve.</p>
+            <p class="case-outcome-lead">Made tax and dispatch validation exceptions easier to diagnose.</p>
             <ul class="chip-list" aria-label="Methods and tools"><li>GST e-invoice</li><li>ERPNext</li><li>Field validation</li></ul>
-            <details class="case-detail"><summary>Read project notes</summary><dl><div><dt>My contribution</dt><dd>Documented how tax and address fields should map, then checked how validation behaved in sandbox cases for B2B and B2C flows.</dd></div><div><dt>Illustrative validation check</dt><dd>Compare expected and actual results for billing and shipping addresses in different states.</dd></div></dl></details>
+            <details class="case-detail">
+              <summary>Read the case study</summary>
+              <dl>
+                <div><dt>The problem</dt><dd>Invoices and shipment documents could fail validation when tax and address fields didn’t line up.</dd></div>
+                <div><dt>What I owned</dt><dd>Mapped tax and address fields for invoice and dispatch workflows and checked business and consumer cases in the sandbox.</dd></div>
+                <div><dt>How I checked it</dt><dd>Compared expected outcomes for billing and shipping addresses in different states. The example uses no invoice or customer data.</dd></div>
+                <div><dt>What changed</dt><dd>Finance and dispatch had a clearer starting point for finding which field caused an exception.</dd></div>
+              </dl>
+            </details>
           </article>
           <article id="auto-procurement" class="case-card" data-category="supply-chain erp" data-case-key="auto-procurement">
             <p class="case-label">Supply Chain · Planning</p>
             <h3>Procurement prioritisation</h3>
-            <p class="case-outcome-lead">Used existing demand and inventory data to inform purchasing and production priorities.</p>
+            <p class="case-outcome-lead">Designed a stock-priority model to inform what to produce or buy next.</p>
             <ul class="chip-list" aria-label="Methods and tools"><li>Demand planning</li><li>Business rules</li><li>ERPNext</li></ul>
-            <details class="case-detail"><summary>Read project notes</summary><dl><div><dt>My contribution</dt><dd>Translated sales, stock and supply signals into prioritisation rules and reviewed how short supply or missing stock should affect the plan.</dd></div><div><dt>Illustrative validation check</dt><dd>Try an illustrative demand spike and compare the recommendation against the stock position.</dd></div></dl></details>
+            <details class="case-detail">
+              <summary>Read the case study</summary>
+              <dl>
+                <div><dt>The problem</dt><dd>Recent sales and current stock on their own did not show which models would run short first.</dd></div>
+                <div><dt>What I owned</dt><dd>Designed a Days of Inventory model combining recent demand, available stock and incoming supply. Defined how to handle missing stock and demand changes.</dd></div>
+                <div><dt>Example decision</dt><dd>Protect committed demand first, then compare coverage across models when deciding how to use spare capacity.</dd></div>
+                <div><dt>Status</dt><dd>Planning design. This case does not claim a measured stockout or revenue improvement.</dd></div>
+              </dl>
+            </details>
           </article>
           <article id="component-tracking" class="case-card" data-category="operations erp" data-case-key="component-tracking">
             <p class="case-label">Operations · Inventory</p>
             <h3>Spare parts allocation and traceability</h3>
-            <p class="case-outcome-lead">Helped teams see what needed replacing and stop incomplete allocations from distorting stock.</p>
+            <p class="case-outcome-lead">Designed checks to stop incomplete reservations from tying up spare parts.</p>
             <ul class="chip-list" aria-label="Methods and tools"><li>ERPNext</li><li>Warehouse controls</li><li>Traceability</li></ul>
-            <details class="case-detail"><summary>Read project notes</summary><dl><div><dt>My contribution</dt><dd>Defined required quantities, eligibility checks and exception flows for replacements across operations stages.</dd></div><div><dt>Illustrative validation check</dt><dd>If a mandatory component cannot be allocated, verify the rest of the provisional reservation is released.</dd></div></dl></details>
+            <details class="case-detail">
+              <summary>Read the case study</summary>
+              <dl>
+                <div><dt>The problem</dt><dd>A partial reservation could reduce available stock without giving the technician a complete set of parts.</dd></div>
+                <div><dt>What I owned</dt><dd>Defined mandatory quantities, eligibility and exception paths for issuing and returning components.</dd></div>
+                <div><dt>How I checked it</dt><dd>Use an illustrative order with a missing mandatory part to check that the incomplete set does not reduce available stock.</dd></div>
+                <div><dt>What changed</dt><dd>The rule makes reservation behaviour explicit and helps teams trace inventory mismatches.</dd></div>
+              </dl>
+            </details>
           </article>
           <article id="shiprocket-logistics" class="case-card" data-category="supply-chain operations" data-case-key="shiprocket-logistics">
             <p class="case-label">Logistics · Fulfilment</p>
             <h3>Shiprocket fulfilment integration</h3>
             <p class="case-outcome-lead">Cut shipment booking from 25 clicks to 3 by linking ERP dispatch and Shiprocket.</p>
             <ul class="chip-list" aria-label="Methods and tools"><li>Shiprocket</li><li>API mapping</li><li>Dispatch</li></ul>
-            <details class="case-detail"><summary>Read project notes</summary><dl><div><dt>My contribution</dt><dd>Mapped shipment records, label and AWB handling, and checked split order workflows with dispatch users.</dd></div><div><dt>Illustrative validation check</dt><dd>Verify a successful label, a carrier exception and a second shipment for a split order.</dd></div></dl></details>
+            <details class="case-detail">
+              <summary>Read the case study</summary>
+              <dl>
+                <div><dt>The problem</dt><dd>Dispatch staff had to move through separate steps to book a shipment and retrieve the carrier label.</dd></div>
+                <div><dt>What I owned</dt><dd>Mapped ERP shipment records to carrier booking, airway bills and labels. Checked how split orders should be handled with dispatch users.</dd></div>
+                <div><dt>How I checked it</dt><dd>Covered a successful booking, a carrier exception and the second shipment in a split order.</dd></div>
+                <div><dt>What changed</dt><dd>A standard booking took 3 clicks instead of 25. The 88% reduction is in clicks, not elapsed time.</dd></div>
+              </dl>
+            </details>
           </article>
         </div>
       </div>
@@ -180,10 +236,11 @@
           <article class="artifact-card" id="renewal-capacity-sample">
             <p class="case-label">Capacity planning · Take-home simulation</p>
             <h3>Renewal Rush 45K</h3>
-            <p>Compared staffing and queue priorities for a fictional insurance renewal covering 45,000 people. The model showed how each choice changed backlog, staffing cost and coverage cards delivered by the deadline.</p>
+            <p>Compared staffing and queue priorities for a fictional insurance renewal covering 45,000 people. In the sample, proportional prioritisation left 146 people without an active card versus 352 under FIFO, at the same assumed staffing cost.</p>
             <ul class="chip-list" aria-label="Methods and tools"><li>Google Sheets</li><li>Scenario modelling</li></ul>
             <details class="case-detail">
               <summary>Read the planning sample</summary>
+              <p><a class="button secondary" download="Renewal-Rush-45K-Anonymous.xlsx" href="data:application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;base64,UEsDBBQAAAAIAPqhlF1Gx01IlQAAAM0AAAAQAAAAZG9jUHJvcHMvYXBwLnhtbE3PTQvCMAwG4L9SdreZih6kDkQ9ip68zy51hbYpbYT67+0EP255ecgboi6JIia2mEXxLuRtMzLHDUDWI/o+y8qhiqHke64x3YGMsRoPpB8eA8OibdeAhTEMOMzit7Dp1C5GZ3XPlkJ3sjpRJsPiWDQ6sScfq9wcChDneiU+ixNLOZcrBf+LU8sVU57mym/8ZAW/B7oXUEsDBBQAAAAIAPqhlF0RSz9iEAEAAJsCAAARAAAAZG9jUHJvcHMvY29yZS54bWzNkjFPwzAQhf9KlT1x4iYdrDQDIBaohEolEJtlXxsLO7Hsq9L+exyTpqoEAxuj37377ul8tbBM9A5eXG/BoQK/OBndeSbsOmkRLSPEixYM91lwdKG4753hGJ7uQCwXn/wAhOb5ihhALjlyMgJTOxOTppaCCQccezfhpZjx9uh0hElBQIOBDj0psoKEPnJtjBBUqOFPiC10MHC92B59uyirp4iMmBGI4Iz/ngBy5kb1R3iskGRynryaXcMwZMMy+sIyCvK+eX6Ne0tV55F3AkKXVwzPFtbJZfLb8v5h95g0NKertKApzXdFycqKVfRjTHqT7xrY9FLt1T9OfAnY1OG+NPe4mYS7c/jUX7TbO2y+AFBLAwQUAAAACAD6oZRdmVycIxAGAACcJwAAEwAAAHhsL3RoZW1lL3RoZW1lMS54bWztWltz2jgUfu+v0Hhn9m0LxjaBtrQTc2l227SZhO1OH4URWI1seWSRhH+/RzYQy5YN7ZJNups8BCzp+85FR+foOHnz7i5i6IaIlPJ4YNkv29a7ty/e4FcyJBFBMBmnr/DACqVMXrVaaQDDOH3JExLD3IKLCEt4FMvWXOBbGi8j1uq0291WhGlsoRhHZGB9XixoQNBUUVpvXyC05R8z+BXLVI1lowETV0EmuYi08vlsxfza3j5lz+k6HTKBbjAbWCB/zm+n5E5aiOFUwsTAamc/VmvH0dJIgILJfZQFukn2o9MVCDINOzqdWM52fPbE7Z+Mytp0NG0a4OPxeDi2y9KLcBwE4FG7nsKd9Gy/pEEJtKNp0GTY9tqukaaqjVNP0/d93+ubaJwKjVtP02t33dOOicat0HgNvvFPh8Ouicar0HTraSYn/a5rpOkWaEJG4+t6EhW15UDTIABYcHbWzNIDll4p+nWUGtkdu91BXPBY7jmJEf7GxQTWadIZljRGcp2QBQ4AN8TRTFB8r0G2iuDCktJckNbPKbVQGgiayIH1R4Ihxdyv/fWXu8mkM3qdfTrOa5R/aasBp+27m8+T/HPo5J+nk9dNQs5wvCwJ8fsjW2GHJ247E3I6HGdCfM/29pGlJTLP7/kK6048Zx9WlrBdz8/knoxyI7vd9lh99k9HbiPXqcCzIteURiRFn8gtuuQROLVJDTITPwidhphqUBwCpAkxlqGG+LTGrBHgE323vgjI342I96tvmj1XoVhJ2oT4EEYa4pxz5nPRbPsHpUbR9lW83KOXWBUBlxjfNKo1LMXWeJXA8a2cPB0TEs2UCwZBhpckJhKpOX5NSBP+K6Xa/pzTQPCULyT6SpGPabMjp3QmzegzGsFGrxt1h2jSPHr+BfmcNQockRsdAmcbs0YhhGm78B6vJI6arcIRK0I+Yhk2GnK1FoG2camEYFoSxtF4TtK0EfxZrDWTPmDI7M2Rdc7WkQ4Rkl43Qj5izouQEb8ehjhKmu2icVgE/Z5ew0nB6ILLZv24fobVM2wsjvdH1BdK5A8mpz/pMjQHo5pZCb2EVmqfqoc0PqgeMgoF8bkePuV6eAo3lsa8UK6CewH/0do3wqv4gsA5fy59z6XvufQ9odK3NyN9Z8HTi1veRm5bxPuuMdrXNC4oY1dyzcjHVK+TKdg5n8Ds/Wg+nvHt+tkkhK+aWS0jFpBLgbNBJLj8i8rwKsQJ6GRbJQnLVNNlN4oSnkIbbulT9UqV1+WvuSi4PFvk6a+hdD4sz/k8X+e0zQszQ7dyS+q2lL61JjhK9LHMcE4eyww7ZzySHbZ3oB01+/ZdduQjpTBTl0O4GkK+A226ndw6OJ6YkbkK01KQb8P56cV4GuI52QS5fZhXbefY0dH758FRsKPvPJYdx4jyoiHuoYaYz8NDh3l7X5hnlcZQNBRtbKwkLEa3YLjX8SwU4GRgLaAHg69RAvJSVWAxW8YDK5CifEyMRehw55dcX+PRkuPbpmW1bq8pdxltIlI5wmmYE2eryt5lscFVHc9VW/Kwvmo9tBVOz/5ZrcifDBFOFgsSSGOUF6ZKovMZU77nK0nEVTi/RTO2EpcYvOPmx3FOU7gSdrYPAjK5uzmpemUxZ6by3y0MCSxbiFkS4k1d7dXnm5yueiJ2+pd3wWDy/XDJRw/lO+df9F1Drn723eP6bpM7SEycecURAXRFAiOVHAYWFzLkUO6SkAYTAc2UyUTwAoJkphyAmPoLvfIMuSkVzq0+OX9FLIOGTl7SJRIUirAMBSEXcuPv75Nqd4zX+iyBbYRUMmTVF8pDicE9M3JD2FQl867aJguF2+JUzbsaviZgS8N6bp0tJ//bXtQ9tBc9RvOjmeAes4dzm3q4wkWs/1jWHvky3zlw2zreA17mEyxDpH7BfYqKgBGrYr66r0/5JZw7tHvxgSCb/NbbpPbd4Ax81KtapWQrET9LB3wfkgZjjFv0NF+PFGKtprGtxtoxDHmAWPMMoWY434dFmhoz1YusOY0Kb0HVQOU/29QNaPYNNByRBV4xmbY2o+ROCjzc/u8NsMLEjuHti78BUEsDBBQAAAAIAPqhlF2QdTCTMwYAAAQVAAAYAAAAeGwvd29ya3NoZWV0cy9zaGVldDEueG1sjVhtb+I4EP4rVk467UnbAoGElwWkAldttbe7Vbt3+9kkDlh17KztQDndj7+xHWgKwfChNInH42cez5s93gr5otaEaPSaM64mwVrrYtRqqWRNcqxuRUE4jGRC5ljDq1y1VCEJTu2knLXCdjtu5ZjyYDq23x7ldCxKzSgnjxKpMs+x3M0IE9tJ0An2H57oaq3Nh9Z0XOAVeSb67+JRwlvroCWlOeGKCo4kySbBXWe0CO0EK/EPJVtVe0bGlKUQL+blIZ0E7cCo5gS9PheM2sXQrnqMAqRF8RfJ9JwwNglmcYBwoumGPMKMSbAUWovcggTIGmv4lknxL+F2fcIICAOwwkqDKifaMOY0mZXOj1brOAAO0J2h6ldld3CgxdhWf94TcG/3B/heYkXmgv2kqV5PgkGAUpLhkuknsf1MKs4joy8RTNlftHWyUTtASakATjUZEOSUu//4tdqr2gTYi+YJYTUhvHZCt5rQPZoQh2cm9KoJPcuMM8XysMAaT8dSbJG00sbe7kHLgQHwjMRIWJatIHyl3Pjss5YwSkGhnj4RTraYoadSrVEv+oL+Q3Nc4ITqHcI8Rb9KUhJUMMw55atxSwMYM7OVwB+AOCAJLyMJLZLwDJI7Lvgup4qkEAuJ4ErL0vnR778NwjD+hO6pfQe0ELISm2eFVEI4llQcpL4JxMDHrBKZKiQkSkQOvrhDKVDnMaF72YSu14QFSagJ5hFK1kIogvCeP8Fo4giFSMsyoNJyivQaa7PP1BiuAOgGDFsRlGAD3UULAhG9Nga5rUohNZmVbz2mRJUp7fOmRF6/eN7TCnmuKPX7payCmV/BoxSFkNV+WRYadMwvgNASthzdP9x/P6ti4Vfx0xBMgWOCufIQFl8mLPbu/Z+MruiSwV4TUbAmpDOnoGsVmFqymfaidrs9bm3qlFwltahLnYJ5i5RCFCWzoQLeJIVSKIzgKRElh1rnIaR/mZC+l5D5OV/e+28TRf1T43uDqHdEUZNU3BscUdT3UvT0lmMg40Dhy22QCQnbaIjb5xWTVjr9T2DAaiXJCspkFRKfjLyJcUlQRl9BCXnFOWw9BKqCcuRld3CZ3YGX3UfrZVBF9BrgQGbZE2zYbmJ2ULExHWfTWXwz649bmWHuiNq62Dy+mTeLLQZebo9iwRS0UtUBerkZXuZm6OXmO7/R0Fe9ZVOoFY3e5tT0HCf91ixu5qQuNu+35s1ii6GXk7ua9SilG5qCxyx3iLznykdMp32ZGSPjdRv8AmWQsl1VmT5UZfKPJn4qZfVA64TxMDrip1EsDDtH/LwTayAIqRwzRiQwYUDSFHEBlU9C4mYm7CjXAuUCwu1aT+p0riCscyGLcUAARehQtxOhNPrw8O2pmbLOCRdhJz7N8lfKLd7JNVRIDH5+gIYVHD0Km+zhNIOg81671oMSP0/hFTxd6N7SlFYlp747I1TU+4CNurXVvJG5sJ6h+mdTz0GuGUjYjp2TuEgreQoeZTL7OyBVQ0ZNB0bVPnN7Oepd0Wr3vBx9Bk0GiY08kwSyjEjfktEVS0b+eD/pwkaoOtyiDWY0da1Bcmj5XY9gUEJO4jZH4eSFiZWXm/gKoP726aTVG6EVeJGCYqpLyV3gSelOlgo2k0KlBsBLkpnNzqDmru3x2IuzfwVOf1dj+8kHWKlk7pySwwE+9a05uGJNf61/qLx035J8NBEvtS3+51z7Fv2AtPWCxHEtNGcQym8yZkDAxptjhxYrAnrkR5txBYfqYNWaPGw3w0vq8AoD/QX7q0gJg1NbTrWvRw/bV5wx/fXvh+GxKJdAEVKuW3O3Nfb4Jbhp5fat857uW/QATauAccMO5QkrU2IJykrGqmqqaL7vsyHzQoCxCiJkn5RokPFm4PCKg3zor1Q/1rVKkGCWGDyAhShwAKifqhbl4AO2jJmtfm8euHQ1tcpTptsFLz9TQFq1KwkwdWWvdsw5Fo4Xtv7WPr9dcdlrlpPvfRjoN44MYGTQNNIdLbpN38P2aAGe0DRyuGE7WSWCVaLGOTClcUYMM+LGkSGMDBtHejDi7nTe+HL3g1+xhKOHQoxkwF37tg+pXToncC9aFPag627U3OUPZHIijQCMZ0Lo/YtZ4HDxOf0fUEsDBBQAAAAIAPqhlF36646fYwUAAMkTAAAYAAAAeGwvd29ya3NoZWV0cy9zaGVldDIueG1snVjbbuM2EP0VQk9JmkQXX2KntoHY7SIB2iJItrvPtETZRChSS1JxvOjHd0jJtmJLlNuHOOL9nMPhzJCTjZBvak2IRh8Z42rqrbXO731fxWuSYXUrcsKhJRUywxqKcuWrXBKc2EEZ86MgGPoZptybTWzds5xNRKEZ5eRZIlVkGZbbOWFiM/VCb1fxQldrbSr82STHK/JK9N/5s4SSv58loRnhigqOJEmn3kN4v4jsANvjGyUbVftGhspSiDdTeEqmXuCZqTlBH685o3YxtK0++x7SIv+DpHpBGJt684GHcKzpO3mGEVNvKbQWmQUJkDXWUJdK8ZNwuz5hBDoDsNz2hqnKrg1t5UxmpfbWap0SQAnowUj1o+Lt7WUx3OrfOwG+2P0BvZdYkYVg32mi11Nv5KGEpLhg+kVsHkml+cDMFwum7C/alH370DkuFMCpBgOCjPLyP/6o9qo2IGwbEFUDoqMBw3HLgF41oGeJlsgsrd+wxrOJFBskbW8DvxftZtkTgo2OTQ8rmu0ItZQbE3zVElopTKhnrxqnKeUrhHmCYpzjmOot+gc9MQbzSWzUh3oWFwxrISe+BjRmqB/DH6DYQ4m6oUQWStQC5YmjrSgkEhuOYpFvr1G8xnxFkF4TRHleaPSOWUEUFKADKzKO5rfo65qqGkIEJUVyDNAJAvPM7PAfBSmAh8iggSrBbx1E+hWRoJ1I36npk8H6eQE7bO4e9s2Qaxi26FpNEwnuBw4knCEHr0E3r4Fzg54JHChOuEZYKRFTUFg10Sxn6dlZjAt8nw0n/nudUb1Hi00izIxL3ZrNzhmOiWvLht3Uhk5qC8HB2OMuZsMTZmFwRG3opPb7ByxTW8SwM/ZJPnCWM2KYOm3zrpvonXsPpUiKuDzVO84J3iqUE3nA1cT97pR7dMT9zsn9QUGcIwl4eQo/Bxxm+Vv0SKVxQwz2HGkIctYhSVDlpsgRlgRxoZGimTnlJHFpNOrWaHSeMVgf8kmYGwCLLp7+erlskmh0KtEoODaQkVOkT35X7ZyzAeKiPO6mPHZShiPHEyxBcRILmahT1k18xyd8eyd0x066cwjNB1swoWdJIK8qfT4ugIn1agZKkeXm0yVDGHTrYPo4hHhp4w8BW69rkJr0qOauC9IfHAvyqVOHAXxSBqfagNojcCoRnaFE5IwriyqkwomF1LUlonXM0RrSOsadHdPC3hk8e84dNyZo6pAmODukQMYAWsy+mrAHU6Sz+eBqPp74qdns453uOXf6EE7tyoKz7a/myJcHsb71zp0+I10J+04FvjYRL+19FyOEbIyH1cSlEhfzwS/z4WW7HH2nHF8Kxg4eD+v/IcUZGU7oTnEcUnQc/UGTEiY7aJTCnQCVkVJBCsRK28hItiRS2TiYgk7bWvx0KnJGYhSemRnttyYWSrfHwHBYPxzDq/nd1XzUooI7V3qEVCAWBZwPCPqawiUVXNFyW+YPNmcxKUKCKcjRFSDDMxKn0J05LXZWQXkMmamqbhcdZlHO2bdqPH25gBMzDa6Da7AXH75vwssWadyp1MJeZMBCTJhUGLKl9V6sKoAabf5TxBifcZV0JxHmwg0RA65tJH5TrqticMZd0R2nv5sjGQZ1B4WANwqjyjQ0AgtF4TUkYD7UXB/ZL9wSTXsUDq+DIHAJE51xx47CbrBD405O7k8GKCRNu7yrhLrchaS9JwK4lkq9XyNov/ZGkBG5sk8ncD82pmGugLXa3QvS+H4BG+s3tEBDU320f3Q6aQmgJWhsgQb7knEAVT5y/YnlinIFiX8KAIPbO3CNstS3LGiR20ShfBYqnzzA2Ik0HaA9FULvCmaB/evd7F9QSwMEFAAAAAgA+qGUXYPaMJjXAgAAYA0AAA0AAAB4bC9zdHlsZXMueG1s3Vffb5swEP5XENJeSxIWFCaC1CJFmrRNldqHvTrBEEv+wYzpyP76+TCFJPVV3V5WjSjBvs/fd3f22Vay1pw4fThSaoJecNluw6Mxzacoag9HKkh7oxoqLVIpLYixXV1HbaMpKVsgCR6tFoskEoTJMM9kJ3bCtMFBddJsw+VkCtzrc2mNyccwcHKFKuk2XNwsPoRRnkUjO88qJWeROHQGK0UEDZ4I34YF4WyvGbAqIhg/OfMKDAfFlQ6MjZ5CBNbS/nLw0vUgsVFHMKn04Nt5cL/7cfispuu9jXOxG563j1/erW7Xd2fjhxckyDi/TNAa8qwhxlAtd7YzcAbjCygY24+nxmZYa3Jartbhmwmt4qwEl3WBxHpGnUSHl418r3RJ9cUKO1OecVoZS9esPsLbqCYC0BglbKNkpFaSDIk9M8aGlT1Qzh+gFL9XF9p9dVY5C6gbOTVtQGPTybgO6J+rOe0z2fVfyQYNe1LmrrPZyKH/o1OG3mtasX7o99XkH1NfzuqrK3XSNPx0y1ktBXW5v9lhnpFnXvBEtWEHKMaD7VIdBj81aR5pb8byjPoKj2+FZ/8u4ntldf5dfONx9r4ijMaaP9tYF9tqsgZwpm7Db3Ac89ljsO8YN0yOvSMrSypf7C4rb8jeXh8X+nZ8SSvScfM4gdtwbn+lJetEOo26h1kYR83tL3CKLJPpSLW+mCxpT8ti7Npz6+IAcw8QrpH52H6JYByH+RHAMD9YBBjHsTA//1M+GzQfh2GxbbzIBuVsUI5j+ZBi+GB+/JzUPv5M0zSOkwSb0aLwRlBg85Yk8PWrYbEBA/MDnv5srvHVxivk9TrA1vS1CsEyxSsRyxSfa0D88waMNPWvNuYHGNgqYLUD/v1+oKb8nDiGVcViw3YwjqQphkAt+ms0SZDZSeDjXx9sl8RxmvoRwPwRxDGGwG7EESwCiAFD4ni4B6/uo+j5norm/1T5b1BLAwQUAAAACAD6oZRdl4q7HMAAAAATAgAACwAAAF9yZWxzLy5yZWxznZK5bsMwDEB/xdCeMAfQIYgzZfEWBPkBVqIP2BIFikWdv6/apXGQCxl5PTwS3B5pQO04pLaLqRj9EFJpWtW4AUi2JY9pzpFCrtQsHjWH0kBE22NDsFosPkAuGWa3vWQWp3OkV4hc152lPdsvT0FvgK86THFCaUhLMw7wzdJ/MvfzDDVF5UojlVsaeNPl/nbgSdGhIlgWmkXJ06IdpX8dx/aQ0+mvYyK0elvo+XFoVAqO3GMljHFitP41gskP7H4AUEsDBBQAAAAIAPqhlF2tQjMLWgEAANYCAAAPAAAAeGwvd29ya2Jvb2sueG1stVJdS8NAEPwr4X6AaYsKlsYXix/gd6Xv12TTLL27DXsbq/31bi4EC4L44lMys8tkZjaLPfFuQ7TLPrwLsTCNSDvP81g24G08oRaCTmpib0Uhb/PYMtgqNgDiXT6bTM5zbzGYy8Wo9cz5MSCBUpCCkj2xRtjH73kPs3eMuEGH8lmY9O7AZB4DejxAVZiJyWJD+1tiPFAQ61Ylk3OFmQ6DNbBg+YNe9Sbf7CYmRuzm1aqRwpxPVLBGjpI2kr5Vj++gywPqhK7RCfDSCtwwdS2GbS+jKfKjGKmH8TmUOOe/1Eh1jSUsqew8BBl6ZHC9wRAbbKPJgvVQmJcOOshK8q1ljBT6aPqtu2qIKervqDSeow74rkpO/8/VSqyuhm2mrZedLhAfGZv9YmyWKhx7q0BVoHpU0ah8r/bMSTQFnJ2eTS9Mwg9UqV5/GL1d59yVck/hnmw1nmX8pS6/AFBLAwQUAAAACAD6oZRdjfcsWrQAAACJAgAAGgAAAHhsL19yZWxzL3dvcmtib29rLnhtbC5yZWxzxZJNCoMwEEavEnKAjtrSRVFX3bgtXiDo+IPRhMyU6u1rdaGBLrqRrsI3Ie97MIkfqBW3ZqCmtSTGXg+UyIbZ3gCoaLBXdDIWh/mmMq5XPEdXg1VFp2qEKAiu4PYMmcZ7psgni78QTVW1Bd5N8exx4C9geBnXUYPIUuTK1ciJhFFvY4LlCE8zWYqsTKTLylDCv4UiTyg6UIh40kibzZq9+vOB9Ty/xa19ievQ38nl4wDez0vfUEsDBBQAAAAIAPqhlF1upyS8HgEAAFcEAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbMWUz07DMAzGX6XKdWoyduCA1l2AK+zAC4TWXaPmn2JvdG+P226TQKNiKhKXRo3t7+f4i7J+O0bArHPWYyEaovigFJYNOI0yRPAcqUNymvg37VTUZat3oFbL5b0qgyfwlFOvITbrJ6j13lL23PE2muALkcCiyB7HxJ5VCB2jNaUmjquDr75R8hNBcuWQg42JuOAEoa4S+sjPgFPd6wFSMhVkW53oRTvOUp1VSEcLKKclrvQY6tqUUIVy77hEYkygK2wAyFk5ii6mycQThvF7N5s/yEwBOXObQkR2LMHtuLMlfXUeWQgSmekjXogsPft80LtdQfVLNo/3I6R28APVsMyf8VePL/o39rH6xz7eQ2j/+qr3q3Ta+DNfDe/J5hNQSwECFAMUAAAACAD6oZRdRsdNSJUAAADNAAAAEAAAAAAAAAAAAAAAgAEAAAAAZG9jUHJvcHMvYXBwLnhtbFBLAQIUAxQAAAAIAPqhlF0RSz9iEAEAAJsCAAARAAAAAAAAAAAAAACAAcMAAABkb2NQcm9wcy9jb3JlLnhtbFBLAQIUAxQAAAAIAPqhlF2ZXJwjEAYAAJwnAAATAAAAAAAAAAAAAACAAQICAAB4bC90aGVtZS90aGVtZTEueG1sUEsBAhQDFAAAAAgA+qGUXZB1MJMzBgAABBUAABgAAAAAAAAAAAAAAICBQwgAAHhsL3dvcmtzaGVldHMvc2hlZXQxLnhtbFBLAQIUAxQAAAAIAPqhlF36646fYwUAAMkTAAAYAAAAAAAAAAAAAACAgawOAAB4bC93b3Jrc2hlZXRzL3NoZWV0Mi54bWxQSwECFAMUAAAACAD6oZRdg9owmNcCAABgDQAADQAAAAAAAAAAAAAAgAFFFAAAeGwvc3R5bGVzLnhtbFBLAQIUAxQAAAAIAPqhlF2XirscwAAAABMCAAALAAAAAAAAAAAAAACAAUcXAABfcmVscy8ucmVsc1BLAQIUAxQAAAAIAPqhlF2tQjMLWgEAANYCAAAPAAAAAAAAAAAAAACAATAYAAB4bC93b3JrYm9vay54bWxQSwECFAMUAAAACAD6oZRdjfcsWrQAAACJAgAAGgAAAAAAAAAAAAAAgAG3GQAAeGwvX3JlbHMvd29ya2Jvb2sueG1sLnJlbHNQSwECFAMUAAAACAD6oZRdbqckvB4BAABXBAAAEwAAAAAAAAAAAAAAgAGjGgAAW0NvbnRlbnRfVHlwZXNdLnhtbFBLBQYAAAAACgAKAIQCAADyGwAAAAA=">Download anonymous spreadsheet (.xlsx)</a></p>
               <dl>
                 <div><dt>Decision</dt><dd>Which queue policy and staffing plan gives the best chance of meeting the deadline without adding unnecessary shifts?</dd></div>
                 <div><dt>Comparison</dt><dd>Hold demand constant, compare two queue policies, then vary staffing to see when the backlog clears.</dd></div>
