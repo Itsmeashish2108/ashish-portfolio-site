@@ -89,11 +89,14 @@
     <!-- Quantifiable Impact Snapshot Section -->
     <section class="section-pad" id="impact" aria-labelledby="impact-title">
       <div class="content-wrap">
-        <div class="section-heading"><p class="eyebrow">01 / SELECTED OUTCOMES</p><h2 id="impact-title">What changed</h2><p>Reported quality inspection outcomes and a snapshot of the commerce integration.</p></div>
+        <div class="section-heading"><p class="eyebrow">01 / SELECTED OUTCOMES</p><h2 id="impact-title">What changed</h2><p>Measured outcomes from quality, fulfilment and finance workflows. The annual inspection value is modelled separately from measured results.</p></div>
         <div class="impact-grid">
           <article class="impact-card"><div class="impact-number">24 → 11 min</div><h3>Inspection cycle</h3><p>Moved inspections from spreadsheets into ERP and standardised which diagnostics and grades were recorded.</p></article>
           <article class="impact-card"><div class="impact-number">26% → 8–10%</div><h3>Missed material requests</h3><p>Linked defect grades to material requests so the next team had a clearer handoff.</p></article>
-          <article class="impact-card"><div class="impact-number">ERP + Shopify</div><h3>Commerce reconciliation</h3><p>Mapped variants and stock and made sync exceptions easier to identify and investigate.</p></article>
+          <article class="impact-card"><div class="impact-number">~₹3.02 lakh/year</div><h3>Estimated inspection capacity value</h3><p>~3,016 staff hours/year at ₹100/hour. Uses 13,920 annual laptop sales as an inspection-volume proxy, one inspection per laptop, and 13 minutes saved per inspection. This is staff time freed, not verified payroll savings.</p></article>
+          <article class="impact-card"><div class="impact-number">25 → 3 clicks</div><h3>Shipment booking</h3><p>Linked dispatch, carrier booking and label retrieval in the ERPNext–Shiprocket workflow.</p></article>
+          <article class="impact-card"><div class="impact-number">40% shorter</div><h3>Refund turnaround</h3><p>Added validation and credit-note automation for cancellations and returns.</p></article>
+          <article class="impact-card"><div class="impact-number">100+ orders/day</div><h3>Shopify–ERPNext sync</h3><p>Mapped orders, variants and stock and made sync exceptions easier to investigate.</p></article>
         </div>
       </div>
     </section>
@@ -124,12 +127,12 @@
             <h3>Shopify and ERP inventory sync</h3>
             <p class="case-outcome-lead">Mapped stock and variants for a Shopify–ERP workflow handling 100+ orders a day.</p>
             <ul class="chip-list" aria-label="Methods and tools"><li>Shopify API</li><li>ERPNext</li><li>Data mapping</li></ul>
-            <details class="case-detail"><summary>Read project notes</summary><dl><div><dt>My contribution</dt><dd>Mapped Shopify variants to ERP items and available stock; helped validate updates and make unmapped items and failed syncs visible.</dd></div><div><dt>Illustrative validation check</dt><dd>Use sample SKUs to check a successful update, a missing mapping and a failed batch.</dd></div></dl></details>
+            <details class="case-detail"><summary>Read project notes</summary><dl><div><dt>My contribution</dt><dd>Mapped Shopify variants to ERP items and available stock. Exposed unmapped items and failed syncs so teams could see which record needed attention and investigate the cause.</dd></div><div><dt>Illustrative validation check</dt><dd>Use sample SKUs to check a successful update, a missing mapping and a failed batch.</dd></div></dl></details>
           </article>
           <article id="refund-automation" class="case-card" data-category="finance e-commerce erp" data-case-key="refund-automation">
             <p class="case-label">Finance · Returns</p>
             <h3>Refund and credit-note workflow</h3>
-            <p class="case-outcome-lead">Turned repetitive return and refund decisions into a more consistent approval flow.</p>
+            <p class="case-outcome-lead">Cut refund turnaround by 40% with validation checks and automated credit notes.</p>
             <ul class="chip-list" aria-label="Methods and tools"><li>ERPNext</li><li>Business rules</li><li>Finance controls</li></ul>
             <details class="case-detail"><summary>Read project notes</summary><dl><div><dt>My contribution</dt><dd>Defined refund checks against the order, dispatch and invoice, with different paths for customer returns, partial returns and RTO. Helped connect approved outcomes to credit-note automation.</dd></div><div><dt>Illustrative validation check</dt><dd>Use sample orders to verify a valid return, mismatched records and an already-refunded item. No production rules or transaction data are shared.</dd></div></dl></details>
           </article>
@@ -157,7 +160,7 @@
           <article id="shiprocket-logistics" class="case-card" data-category="supply-chain operations" data-case-key="shiprocket-logistics">
             <p class="case-label">Logistics · Fulfilment</p>
             <h3>Shiprocket fulfilment integration</h3>
-            <p class="case-outcome-lead">Reduced manual shipment handoffs by linking ERP dispatch to a carrier integration.</p>
+            <p class="case-outcome-lead">Cut shipment booking from 25 clicks to 3 by linking ERP dispatch and Shiprocket.</p>
             <ul class="chip-list" aria-label="Methods and tools"><li>Shiprocket</li><li>API mapping</li><li>Dispatch</li></ul>
             <details class="case-detail"><summary>Read project notes</summary><dl><div><dt>My contribution</dt><dd>Mapped shipment records, label and AWB handling, and checked split order workflows with dispatch users.</dd></div><div><dt>Illustrative validation check</dt><dd>Verify a successful label, a carrier exception and a second shipment for a split order.</dd></div></dl></details>
           </article>
